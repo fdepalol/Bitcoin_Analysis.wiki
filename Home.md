@@ -10,7 +10,7 @@ Anàlisis de l'evolució de diversos atributs del bitcoin al llarg de la seva hi
 
 * Bitcoin_Entrega.ipynb -> Notebook python amb el codi i representacions gràfiques
 
-* 
+* PRA2_Btc.pdf -> PDF amb les respotes a les qüestions
 
 * README.md -> Descripció bàsica del projecte
 
