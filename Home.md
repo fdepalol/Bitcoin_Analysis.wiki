@@ -6,7 +6,7 @@ Anàlisis de l'evolució de diversos atributs del bitcoin al llarg de la seva hi
 
 * BitCoin.csv -> Dataset original https://www.kaggle.com/aditeloo/bitcoin
 
-* Bitcoin_noNulls.csv -> Dataset sense valors nuls
+* Bitcoin_noNulls.xlsx -> Dataset sense valors nuls
 
 * Bitcoin_Entrega.ipynb -> Notebook python amb el codi i representacions gràfiques
 
